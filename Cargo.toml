@@ -1,0 +1,25 @@
+[package]
+name = "fast-dedup"
+version = "0.3.0"
+edition = "2021"
+description = "Fast CLI to find and clean duplicate and similar files (BLAKE3 + byte verify)"
+readme = "README.md"
+license = "MIT"
+keywords = ["dedup", "duplicate", "files", "cli", "blake3"]
+categories = ["command-line-utilities", "filesystem"]
+
+[dependencies]
+blake3 = "1.5"
+clap = { version = "4.5", features = ["derive"] }
+console = "0.15"
+image = "0.25"
+indicatif = "0.17"
+rayon = "1.10"
+same-file = "1.0"
+trash = "5.0"
+walkdir = "2.5"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1

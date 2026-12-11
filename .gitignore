@@ -1,0 +1,16 @@
+# Build output
+/target/
+
+# Kết quả quét / báo cáo cá nhân (chứa đường dẫn máy bạn)
+*.csv
+report*.json
+ketqua*
+
+# Hash cache
+*.bin
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
